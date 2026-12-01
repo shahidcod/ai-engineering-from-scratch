@@ -12,14 +12,14 @@ What I want to build, in my words: "anything fun innovtive can get me a job anyw
 ## Placement
 - Date: 2026-12-01
 - Score: 3/10 (Math & Statistics 2/2, Classical ML 1/2, Deep Learning 0/2, NLP & Transformers 0/2, Applied AI 0/2; rounds 3-5 not taken because I have not studied those topics yet)
-- Entry point: Phase 1: Math Foundations
+- Entry point: Phase 0: Setup & Tooling (the quiz placed me at Phase 1; I added Phase 0 to set up my own computer first)
 - Pace: as fast as possible
 - Python: I know the basics (arguments, strings, types, input, simple functions) and want real mastery
 
 ## Path
 | Phase | Name | Status | Est. hours |
 |-------|------|--------|------------|
-| 0 | Setup & Tooling | Skip | -- |
+| 0 | Setup & Tooling | Do | 14 |
 | 1 | Math Foundations | Do | 23 |
 | 2 | ML Fundamentals | Do | 21 |
 | 3 | Deep Learning Core | Do | 15 |
